@@ -1,6 +1,6 @@
 # Ben Shvartsman
 
-Personal portfolio: an interactive frog walk through my studies, work, projects, and interests.
+Personal portfolio: The Tale of Benji Frog, a storybook walk in the style of H. J. Ford's engravings through my studies, work and interests.
 
 ## Website
 
@@ -10,10 +10,10 @@ Personal portfolio: an interactive frog walk through my studies, work, projects,
 
 ## Editing
 
-Edit `index.html`, `style.css`, or `script.js`, then push to `main`. GitHub Pages automatically publishes the changes. The site uses plain HTML, CSS, and JavaScript, with local fonts and assets; no build step or dependencies are needed.
+Edit `index.html`, then push to `main`. GitHub Pages automatically publishes the changes. The page is one self-contained HTML file; its drawings are in `o/` (cut-outs) and `t/` (repeating scenery), with the paper in `paper.png` and `fibre.png`. No build step is needed. Fonts load from Google Fonts.
 
 To preview locally, serve this folder with any static web server.
 
-The frog responds to arrow keys and touch controls. The walk supports scrolling, keyboard navigation, and a vertical reading layout for reduced motion and short screens.
+The frog walks with scrolling, dragging, the arrow keys, or swipes on a phone. Deep links such as `#google` or `#contact` jump to a chapter.
 
 Company-logo source information is recorded in `assets/logos/sources.json`.
